@@ -1,0 +1,10 @@
+# Desktop app (app.py, charts.py, db_service.py)
+pandas
+numpy
+matplotlib
+Pillow
+
+# Scrapers (get_house.py, get_house_thread.py)
+selenium
+beautifulsoup4
+lxml
